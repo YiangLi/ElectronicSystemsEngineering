@@ -1,0 +1,212 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<?fileVersion 4.0.0?><cproject storage_type_id="org.eclipse.cdt.core.XmlProjectDescriptionStorage">
+    <storageModule moduleId="org.eclipse.cdt.core.settings">
+        <cconfiguration id="com.ti.ccstudio.buildDefinitions.TMS470.Default.51011959">
+            <storageModule buildSystemId="org.eclipse.cdt.managedbuilder.core.configurationDataProvider" id="com.ti.ccstudio.buildDefinitions.TMS470.Default.51011959" moduleId="org.eclipse.cdt.core.settings" name="FlashROM_Library">
+                <macros>
+                    <stringMacro name="SRC_COMMON_DIR" type="VALUE_PATH_ANY" value="${SRC_BLE_DIR}/../../../source/ti/ble5stack"/>
+                    <stringMacro name="TOOLS_BLE_DIR" type="VALUE_PATH_ANY" value="${SRC_BLE_DIR}/../../../tools/ble5stack"/>
+                    <stringMacro name="EXAMPLE_BLE_ROOT" type="VALUE_PATH_ANY" value="${COM_TI_SIMPLELINK_CC2640R2_SDK_INSTALL_DIR}/examples/rtos/CC2640R2_LAUNCHXL/ble5stack/simple_peripheral"/>
+                    <stringMacro name="SRC_BLE_DIR" type="VALUE_PATH_ANY" value="${COM_TI_SIMPLELINK_CC2640R2_SDK_INSTALL_DIR}/source/ti/ble5stack"/>
+                </macros>
+                <externalSettings/>
+                <extensions>
+                    <extension id="org.eclipse.cdt.core.GmakeErrorParser" point="com.ti.ccs.project.ErrorParser"/>
+                    <extension id="com.ti.ccs.errorparser.CompilerErrorParser_TI" point="com.ti.ccs.project.ErrorParser"/>
+                </extensions>
+            </storageModule>
+            <storageModule moduleId="cdtBuildSystem" version="4.0.0">
+                <configuration artifactExtension="lib" artifactName="${ProjName}" buildProperties="" cleanCommand="${CG_CLEAN_CMD}" description="" id="com.ti.ccstudio.buildDefinitions.TMS470.Default.51011959" name="FlashROM_Library" parent="com.ti.ccstudio.buildDefinitions.TMS470.Default" prebuildStep="    ${TOOLS_BLE_DIR}/lib_search/lib_search    --opt ${PROJECT_LOC}/TOOLS/build_config.opt    --lib-dir ${SRC_BLE_DIR}/blelib/cc26x0r2    --cmd ${PROJECT_LOC}/FlashROM_Library/lib_linker.cmd    --xml ${TOOLS_BLE_DIR}/lib_search/lib_search.xml    --sym-dir ${SRC_BLE_DIR}/symbols/cc26x0r2">
+                    <folderInfo id="com.ti.ccstudio.buildDefinitions.TMS470.Default.51011959." name="/" resourcePath="">
+                        <toolChain id="com.ti.ccstudio.buildDefinitions.TMS470_18.12.libraryDebugToolchain.65553199" name="TI Build Tools" superClass="com.ti.ccstudio.buildDefinitions.TMS470_18.12.libraryDebugToolchain" targetTool="com.ti.ccstudio.buildDefinitions.TMS470_18.12.library.librarianDebug.1905546966">
+                            <option id="com.ti.ccstudio.buildDefinitions.core.OPT_TAGS.598530525" superClass="com.ti.ccstudio.buildDefinitions.core.OPT_TAGS" valueType="stringList">
+                                <listOptionValue value="DEVICE_CONFIGURATION_ID=Cortex M.CC2640R2F"/>
+                                <listOptionValue value="DEVICE_CORE_ID="/>
+                                <listOptionValue value="DEVICE_ENDIANNESS=little"/>
+                                <listOptionValue value="OUTPUT_FORMAT=ELF"/>
+                                <listOptionValue value="CCS_MBS_VERSION=70.0.0"/>
+                                <listOptionValue value="OUTPUT_TYPE=staticLibrary"/>
+                                <listOptionValue value="PRODUCTS=com.ti.rtsc.XDCtools:3.51.3.28_core;com.ti.SIMPLELINK_CC2640R2_SDK:5.30.0.03;"/>
+                                <listOptionValue value="PRODUCT_MACRO_IMPORTS={&quot;com.ti.rtsc.XDCtools&quot;:[&quot;${COM_TI_XDC_INCLUDE_PATH}&quot;,&quot;${COM_TI_XDC_LIBRARY_PATH}&quot;,&quot;${COM_TI_XDC_LIBRARIES}&quot;,&quot;${COM_TI_XDC_SYMBOLS}&quot;,&quot;${COM_TI_XDC_SYSCONFIG_MANIFEST}&quot;],&quot;com.ti.SIMPLELINK_CC2640R2_SDK&quot;:[&quot;${COM_TI_SIMPLELINK_CC2640R2_SDK_INCLUDE_PATH}&quot;,&quot;${COM_TI_SIMPLELINK_CC2640R2_SDK_LIBRARY_PATH}&quot;,&quot;${COM_TI_SIMPLELINK_CC2640R2_SDK_LIBRARIES}&quot;,&quot;${COM_TI_SIMPLELINK_CC2640R2_SDK_SYMBOLS}&quot;,&quot;${COM_TI_SIMPLELINK_CC2640R2_SDK_SYSCONFIG_MANIFEST}&quot;]}"/>
+                            </option>
+                            <option id="com.ti.ccstudio.buildDefinitions.core.OPT_CODEGEN_VERSION.1372182093" superClass="com.ti.ccstudio.buildDefinitions.core.OPT_CODEGEN_VERSION" value="18.12.5.LTS" valueType="string"/>
+                            <targetPlatform id="com.ti.ccstudio.buildDefinitions.TMS470_18.12.library.targetPlatformDebug.1748628816" name="Platform" superClass="com.ti.ccstudio.buildDefinitions.TMS470_18.12.library.targetPlatformDebug"/>
+                            <builder buildPath="${BuildDirectory}" id="com.ti.ccstudio.buildDefinitions.TMS470_18.12.library.builderDebug.699646340" keepEnvironmentInBuildfile="false" name="GNU Make" parallelBuildOn="true" parallelizationNumber="optimal" superClass="com.ti.ccstudio.buildDefinitions.TMS470_18.12.library.builderDebug"/>
+                            <tool id="com.ti.ccstudio.buildDefinitions.TMS470_18.12.library.compilerDebug.191000769" name="Arm Compiler" superClass="com.ti.ccstudio.buildDefinitions.TMS470_18.12.library.compilerDebug">
+                                <option id="com.ti.ccstudio.buildDefinitions.TMS470_18.12.compilerID.SILICON_VERSION.780521825" superClass="com.ti.ccstudio.buildDefinitions.TMS470_18.12.compilerID.SILICON_VERSION" value="com.ti.ccstudio.buildDefinitions.TMS470_18.12.compilerID.SILICON_VERSION.7M3" valueType="enumerated"/>
+                                <option id="com.ti.ccstudio.buildDefinitions.TMS470_18.12.compilerID.CODE_STATE.2018342119" superClass="com.ti.ccstudio.buildDefinitions.TMS470_18.12.compilerID.CODE_STATE" value="com.ti.ccstudio.buildDefinitions.TMS470_18.12.compilerID.CODE_STATE.16" valueType="enumerated"/>
+                                <option id="com.ti.ccstudio.buildDefinitions.TMS470_18.12.compilerID.ABI.784083622" superClass="com.ti.ccstudio.buildDefinitions.TMS470_18.12.compilerID.ABI" value="com.ti.ccstudio.buildDefinitions.TMS470_18.12.compilerID.ABI.eabi" valueType="enumerated"/>
+                                <option id="com.ti.ccstudio.buildDefinitions.TMS470_18.12.compilerID.DISPLAY_ERROR_NUMBER.2086139464" superClass="com.ti.ccstudio.buildDefinitions.TMS470_18.12.compilerID.DISPLAY_ERROR_NUMBER" value="true" valueType="boolean"/>
+                                <option id="com.ti.ccstudio.buildDefinitions.TMS470_18.12.compilerID.DIAG_WARNING.121246596" superClass="com.ti.ccstudio.buildDefinitions.TMS470_18.12.compilerID.DIAG_WARNING" valueType="stringList">
+                                    <listOptionValue value="225"/>
+                                </option>
+                                <option id="com.ti.ccstudio.buildDefinitions.TMS470_18.12.compilerID.DIAG_WRAP.1544905124" superClass="com.ti.ccstudio.buildDefinitions.TMS470_18.12.compilerID.DIAG_WRAP" value="com.ti.ccstudio.buildDefinitions.TMS470_18.12.compilerID.DIAG_WRAP.off" valueType="enumerated"/>
+                                <option id="com.ti.ccstudio.buildDefinitions.TMS470_18.12.compilerID.INCLUDE_PATH.130430548" superClass="com.ti.ccstudio.buildDefinitions.TMS470_18.12.compilerID.INCLUDE_PATH" valueType="includePath">
+                                    <listOptionValue value="${COM_TI_XDC_INCLUDE_PATH}"/>
+                                    <listOptionValue value="${COM_TI_SIMPLELINK_CC2640R2_SDK_INCLUDE_PATH}"/>
+                                    <listOptionValue value="${PROJECT_ROOT}"/>
+                                    <listOptionValue value="${XDC_INCLUDE_PATH}"/>
+                                    <listOptionValue value="${SRC_BLE_DIR}/controller/cc26xx/inc"/>
+                                    <listOptionValue value="${SRC_BLE_DIR}/inc"/>
+                                    <listOptionValue value="${SRC_BLE_DIR}/rom"/>
+                                    <listOptionValue value="${SRC_BLE_DIR}/common/cc26xx"/>
+                                    <listOptionValue value="${SRC_BLE_DIR}/common/cc26xx/npi/stack"/>
+                                    <listOptionValue value="${SRC_BLE_DIR}/icall/inc"/>
+                                    <listOptionValue value="${SRC_COMMON_DIR}/hal/src/target/_common"/>
+                                    <listOptionValue value="${SRC_COMMON_DIR}/hal/src/target/_common/cc26xx"/>
+                                    <listOptionValue value="${SRC_COMMON_DIR}/hal/src/target"/>
+                                    <listOptionValue value="${SRC_COMMON_DIR}/hal/src/inc"/>
+                                    <listOptionValue value="${SRC_COMMON_DIR}/icall/src/inc"/>
+                                    <listOptionValue value="${SRC_COMMON_DIR}/npi/src"/>
+                                    <listOptionValue value="${SRC_COMMON_DIR}/osal/src/inc"/>
+                                    <listOptionValue value="${SRC_COMMON_DIR}/services/src/aes/cc26xx"/>
+                                    <listOptionValue value="${SRC_COMMON_DIR}/services/src/nv/cc26xx"/>
+                                    <listOptionValue value="${SRC_COMMON_DIR}/services/src/nv"/>
+                                    <listOptionValue value="${SRC_COMMON_DIR}/services/src/saddr"/>
+                                    <listOptionValue value="${SRC_BLE_DIR}/../../../source/ti/devices/cc26x0r2"/>
+                                    <listOptionValue value="${SRC_BLE_DIR}/../../../source/ti/devices/cc26x0r2/rf_patches"/>
+                                    <listOptionValue value="${SRC_BLE_DIR}/../../../source/ti/devices/cc26x0r2/inc"/>
+                                    <listOptionValue value="${SRC_BLE_DIR}/../../../source"/>
+                                    <listOptionValue value="${SRC_BLE_DIR}/../../../kernel/tirtos/packages"/>
+                                    <listOptionValue value="${XDC_CG_ROOT}/packages"/>
+                                    <listOptionValue value="${CG_TOOL_ROOT}/include"/>
+                                </option>
+                                <option id="com.ti.ccstudio.buildDefinitions.TMS470_18.12.compilerID.LITTLE_ENDIAN.626064849" superClass="com.ti.ccstudio.buildDefinitions.TMS470_18.12.compilerID.LITTLE_ENDIAN" value="true" valueType="boolean"/>
+                                <option id="com.ti.ccstudio.buildDefinitions.TMS470_18.12.compilerID.DEFINE.1284260127" superClass="com.ti.ccstudio.buildDefinitions.TMS470_18.12.compilerID.DEFINE" valueType="definedSymbols">
+                                    <listOptionValue value="${COM_TI_XDC_SYMBOLS}"/>
+                                    <listOptionValue value="${COM_TI_SIMPLELINK_CC2640R2_SDK_SYMBOLS}"/>
+                                    <listOptionValue value="${XDC_SYMBOLS}"/>
+                                    <listOptionValue value="DeviceFamily_CC26X0R2"/>
+                                </option>
+                                <option id="com.ti.ccstudio.buildDefinitions.TMS470_18.12.compilerID.CMD_FILE.1252937596" superClass="com.ti.ccstudio.buildDefinitions.TMS470_18.12.compilerID.CMD_FILE" valueType="stringList">
+                                    <listOptionValue value="${PROJECT_LOC}/TOOLS/defines/ble5_simple_peripheral_cc2640r2lp_stack_library_FlashROM_Library.opt"/>
+                                    <listOptionValue value="${SRC_BLE_DIR}/config/build_components.opt"/>
+                                    <listOptionValue value="${SRC_BLE_DIR}/config/factory_config.opt"/>
+                                    <listOptionValue value="${PROJECT_LOC}/TOOLS/build_config.opt"/>
+                                </option>
+                                <option id="com.ti.ccstudio.buildDefinitions.TMS470_18.12.compilerID.OPT_LEVEL.1200490111" superClass="com.ti.ccstudio.buildDefinitions.TMS470_18.12.compilerID.OPT_LEVEL" value="com.ti.ccstudio.buildDefinitions.TMS470_18.12.compilerID.OPT_LEVEL.4" valueType="enumerated"/>
+                                <option id="com.ti.ccstudio.buildDefinitions.TMS470_18.12.compilerID.OPT_FOR_SPEED.780720599" superClass="com.ti.ccstudio.buildDefinitions.TMS470_18.12.compilerID.OPT_FOR_SPEED" value="com.ti.ccstudio.buildDefinitions.TMS470_18.12.compilerID.OPT_FOR_SPEED.0" valueType="enumerated"/>
+                                <option id="com.ti.ccstudio.buildDefinitions.TMS470_18.12.compilerID.DEBUGGING_MODEL.1110403256" superClass="com.ti.ccstudio.buildDefinitions.TMS470_18.12.compilerID.DEBUGGING_MODEL" value="com.ti.ccstudio.buildDefinitions.TMS470_18.12.compilerID.DEBUGGING_MODEL.SYMDEBUG__DWARF" valueType="enumerated"/>
+                                <option id="com.ti.ccstudio.buildDefinitions.TMS470_18.12.compilerID.C_DIALECT.503299042" superClass="com.ti.ccstudio.buildDefinitions.TMS470_18.12.compilerID.C_DIALECT" value="com.ti.ccstudio.buildDefinitions.TMS470_18.12.compilerID.C_DIALECT.C99" valueType="enumerated"/>
+                                <option id="com.ti.ccstudio.buildDefinitions.TMS470_18.12.compilerID.GCC.1192194169" superClass="com.ti.ccstudio.buildDefinitions.TMS470_18.12.compilerID.GCC" value="true" valueType="boolean"/>
+                                <option id="com.ti.ccstudio.buildDefinitions.TMS470_18.12.compilerID.GEN_FUNC_SUBSECTIONS.1153991164" superClass="com.ti.ccstudio.buildDefinitions.TMS470_18.12.compilerID.GEN_FUNC_SUBSECTIONS" value="com.ti.ccstudio.buildDefinitions.TMS470_18.12.compilerID.GEN_FUNC_SUBSECTIONS.on" valueType="enumerated"/>
+                            </tool>
+                            <tool id="com.ti.ccstudio.buildDefinitions.TMS470_18.12.library.librarianDebug.1905546966" name="Arm Archiver" superClass="com.ti.ccstudio.buildDefinitions.TMS470_18.12.library.librarianDebug">
+                                <option id="com.ti.ccstudio.buildDefinitions.TMS470_18.12.archiverID.OUTPUT_FILE.766045353" superClass="com.ti.ccstudio.buildDefinitions.TMS470_18.12.archiverID.OUTPUT_FILE" value="${ProjName}.lib" valueType="string"/>
+                            </tool>
+                        </toolChain>
+                    </folderInfo>
+                    <sourceEntries>
+                        <entry excluding="TOOLS/build_config_ptm.opt|TOOLS/defines/ble5_simple_peripheral_cc2640r2lp_stack_library_FlashROM_Library_PTM.opt" flags="VALUE_WORKSPACE_PATH|RESOLVED" kind="sourcePath" name=""/>
+                    </sourceEntries>
+                </configuration>
+            </storageModule>
+            <storageModule moduleId="org.eclipse.cdt.core.externalSettings"/>
+        </cconfiguration>
+        <cconfiguration id="com.ti.ccstudio.buildDefinitions.TMS470.Default.842046740">
+            <storageModule buildSystemId="org.eclipse.cdt.managedbuilder.core.configurationDataProvider" id="com.ti.ccstudio.buildDefinitions.TMS470.Default.842046740" moduleId="org.eclipse.cdt.core.settings" name="FlashROM_Library_PTM">
+                <macros>
+                    <stringMacro name="SRC_COMMON_DIR" type="VALUE_PATH_ANY" value="${SRC_BLE_DIR}/../../../source/ti/ble5stack"/>
+                    <stringMacro name="TOOLS_BLE_DIR" type="VALUE_PATH_ANY" value="${SRC_BLE_DIR}/../../../tools/ble5stack"/>
+                    <stringMacro name="EXAMPLE_BLE_ROOT" type="VALUE_PATH_ANY" value="${COM_TI_SIMPLELINK_CC2640R2_SDK_INSTALL_DIR}/examples/rtos/CC2640R2_LAUNCHXL/ble5stack/simple_peripheral"/>
+                    <stringMacro name="SRC_BLE_DIR" type="VALUE_PATH_ANY" value="${COM_TI_SIMPLELINK_CC2640R2_SDK_INSTALL_DIR}/source/ti/ble5stack"/>
+                </macros>
+                <externalSettings/>
+                <extensions>
+                    <extension id="org.eclipse.cdt.core.GmakeErrorParser" point="com.ti.ccs.project.ErrorParser"/>
+                    <extension id="com.ti.ccs.errorparser.CompilerErrorParser_TI" point="com.ti.ccs.project.ErrorParser"/>
+                </extensions>
+            </storageModule>
+            <storageModule moduleId="cdtBuildSystem" version="4.0.0">
+                <configuration artifactExtension="lib" artifactName="${ProjName}" buildProperties="" cleanCommand="${CG_CLEAN_CMD}" description="" id="com.ti.ccstudio.buildDefinitions.TMS470.Default.842046740" name="FlashROM_Library_PTM" parent="com.ti.ccstudio.buildDefinitions.TMS470.Default" prebuildStep="    ${TOOLS_BLE_DIR}/lib_search/lib_search    --opt ${PROJECT_LOC}/TOOLS/build_config.opt    --lib-dir ${SRC_BLE_DIR}/blelib/cc26x0r2    --cmd ${PROJECT_LOC}/FlashROM_Library_PTM/lib_linker.cmd    --xml ${TOOLS_BLE_DIR}/lib_search/lib_search.xml    --sym-dir ${SRC_BLE_DIR}/symbols/cc26x0r2">
+                    <folderInfo id="com.ti.ccstudio.buildDefinitions.TMS470.Default.842046740." name="/" resourcePath="">
+                        <toolChain id="com.ti.ccstudio.buildDefinitions.TMS470_18.12.libraryDebugToolchain.1493240905" name="TI Build Tools" superClass="com.ti.ccstudio.buildDefinitions.TMS470_18.12.libraryDebugToolchain" targetTool="com.ti.ccstudio.buildDefinitions.TMS470_18.12.library.librarianDebug.1277291322">
+                            <option id="com.ti.ccstudio.buildDefinitions.core.OPT_TAGS.1739639145" superClass="com.ti.ccstudio.buildDefinitions.core.OPT_TAGS" valueType="stringList">
+                                <listOptionValue value="DEVICE_CONFIGURATION_ID=Cortex M.CC2640R2F"/>
+                                <listOptionValue value="DEVICE_CORE_ID="/>
+                                <listOptionValue value="DEVICE_ENDIANNESS=little"/>
+                                <listOptionValue value="OUTPUT_FORMAT=ELF"/>
+                                <listOptionValue value="CCS_MBS_VERSION=70.0.0"/>
+                                <listOptionValue value="OUTPUT_TYPE=staticLibrary"/>
+                                <listOptionValue value="PRODUCTS=com.ti.rtsc.XDCtools:3.51.3.28_core;com.ti.SIMPLELINK_CC2640R2_SDK:5.30.0.03;"/>
+                                <listOptionValue value="PRODUCT_MACRO_IMPORTS={&quot;com.ti.rtsc.XDCtools&quot;:[&quot;${COM_TI_XDC_INCLUDE_PATH}&quot;,&quot;${COM_TI_XDC_LIBRARY_PATH}&quot;,&quot;${COM_TI_XDC_LIBRARIES}&quot;,&quot;${COM_TI_XDC_SYMBOLS}&quot;,&quot;${COM_TI_XDC_SYSCONFIG_MANIFEST}&quot;],&quot;com.ti.SIMPLELINK_CC2640R2_SDK&quot;:[&quot;${COM_TI_SIMPLELINK_CC2640R2_SDK_INCLUDE_PATH}&quot;,&quot;${COM_TI_SIMPLELINK_CC2640R2_SDK_LIBRARY_PATH}&quot;,&quot;${COM_TI_SIMPLELINK_CC2640R2_SDK_LIBRARIES}&quot;,&quot;${COM_TI_SIMPLELINK_CC2640R2_SDK_SYMBOLS}&quot;,&quot;${COM_TI_SIMPLELINK_CC2640R2_SDK_SYSCONFIG_MANIFEST}&quot;]}"/>
+                            </option>
+                            <option id="com.ti.ccstudio.buildDefinitions.core.OPT_CODEGEN_VERSION.2130024515" superClass="com.ti.ccstudio.buildDefinitions.core.OPT_CODEGEN_VERSION" value="18.12.5.LTS" valueType="string"/>
+                            <targetPlatform id="com.ti.ccstudio.buildDefinitions.TMS470_18.12.library.targetPlatformDebug.2073100436" name="Platform" superClass="com.ti.ccstudio.buildDefinitions.TMS470_18.12.library.targetPlatformDebug"/>
+                            <builder buildPath="${BuildDirectory}" id="com.ti.ccstudio.buildDefinitions.TMS470_18.12.library.builderDebug.1876718774" keepEnvironmentInBuildfile="false" name="GNU Make" parallelBuildOn="true" parallelizationNumber="optimal" superClass="com.ti.ccstudio.buildDefinitions.TMS470_18.12.library.builderDebug"/>
+                            <tool id="com.ti.ccstudio.buildDefinitions.TMS470_18.12.library.compilerDebug.512858415" name="Arm Compiler" superClass="com.ti.ccstudio.buildDefinitions.TMS470_18.12.library.compilerDebug">
+                                <option id="com.ti.ccstudio.buildDefinitions.TMS470_18.12.compilerID.SILICON_VERSION.1441274090" superClass="com.ti.ccstudio.buildDefinitions.TMS470_18.12.compilerID.SILICON_VERSION" value="com.ti.ccstudio.buildDefinitions.TMS470_18.12.compilerID.SILICON_VERSION.7M3" valueType="enumerated"/>
+                                <option id="com.ti.ccstudio.buildDefinitions.TMS470_18.12.compilerID.CODE_STATE.2069427758" superClass="com.ti.ccstudio.buildDefinitions.TMS470_18.12.compilerID.CODE_STATE" value="com.ti.ccstudio.buildDefinitions.TMS470_18.12.compilerID.CODE_STATE.16" valueType="enumerated"/>
+                                <option id="com.ti.ccstudio.buildDefinitions.TMS470_18.12.compilerID.ABI.1963730905" superClass="com.ti.ccstudio.buildDefinitions.TMS470_18.12.compilerID.ABI" value="com.ti.ccstudio.buildDefinitions.TMS470_18.12.compilerID.ABI.eabi" valueType="enumerated"/>
+                                <option id="com.ti.ccstudio.buildDefinitions.TMS470_18.12.compilerID.DISPLAY_ERROR_NUMBER.1024118142" superClass="com.ti.ccstudio.buildDefinitions.TMS470_18.12.compilerID.DISPLAY_ERROR_NUMBER" value="true" valueType="boolean"/>
+                                <option id="com.ti.ccstudio.buildDefinitions.TMS470_18.12.compilerID.DIAG_WARNING.1647846704" superClass="com.ti.ccstudio.buildDefinitions.TMS470_18.12.compilerID.DIAG_WARNING" valueType="stringList">
+                                    <listOptionValue value="225"/>
+                                </option>
+                                <option id="com.ti.ccstudio.buildDefinitions.TMS470_18.12.compilerID.DIAG_WRAP.2098717969" superClass="com.ti.ccstudio.buildDefinitions.TMS470_18.12.compilerID.DIAG_WRAP" value="com.ti.ccstudio.buildDefinitions.TMS470_18.12.compilerID.DIAG_WRAP.off" valueType="enumerated"/>
+                                <option id="com.ti.ccstudio.buildDefinitions.TMS470_18.12.compilerID.INCLUDE_PATH.129366451" superClass="com.ti.ccstudio.buildDefinitions.TMS470_18.12.compilerID.INCLUDE_PATH" valueType="includePath">
+                                    <listOptionValue value="${COM_TI_XDC_INCLUDE_PATH}"/>
+                                    <listOptionValue value="${COM_TI_SIMPLELINK_CC2640R2_SDK_INCLUDE_PATH}"/>
+                                    <listOptionValue value="${PROJECT_ROOT}"/>
+                                    <listOptionValue value="${XDC_INCLUDE_PATH}"/>
+                                    <listOptionValue value="${SRC_BLE_DIR}/controller/cc26xx/inc"/>
+                                    <listOptionValue value="${SRC_BLE_DIR}/inc"/>
+                                    <listOptionValue value="${SRC_BLE_DIR}/rom"/>
+                                    <listOptionValue value="${SRC_BLE_DIR}/common/cc26xx"/>
+                                    <listOptionValue value="${SRC_BLE_DIR}/common/cc26xx/npi/stack"/>
+                                    <listOptionValue value="${SRC_BLE_DIR}/icall/inc"/>
+                                    <listOptionValue value="${SRC_COMMON_DIR}/hal/src/target/_common"/>
+                                    <listOptionValue value="${SRC_COMMON_DIR}/hal/src/target/_common/cc26xx"/>
+                                    <listOptionValue value="${SRC_COMMON_DIR}/hal/src/target"/>
+                                    <listOptionValue value="${SRC_COMMON_DIR}/hal/src/inc"/>
+                                    <listOptionValue value="${SRC_COMMON_DIR}/icall/src/inc"/>
+                                    <listOptionValue value="${SRC_COMMON_DIR}/npi/src"/>
+                                    <listOptionValue value="${SRC_COMMON_DIR}/osal/src/inc"/>
+                                    <listOptionValue value="${SRC_COMMON_DIR}/services/src/aes/cc26xx"/>
+                                    <listOptionValue value="${SRC_COMMON_DIR}/services/src/nv/cc26xx"/>
+                                    <listOptionValue value="${SRC_COMMON_DIR}/services/src/nv"/>
+                                    <listOptionValue value="${SRC_COMMON_DIR}/services/src/saddr"/>
+                                    <listOptionValue value="${SRC_BLE_DIR}/../../../source/ti/devices/cc26x0r2"/>
+                                    <listOptionValue value="${SRC_BLE_DIR}/../../../source/ti/devices/cc26x0r2/rf_patches"/>
+                                    <listOptionValue value="${SRC_BLE_DIR}/../../../source/ti/devices/cc26x0r2/inc"/>
+                                    <listOptionValue value="${SRC_BLE_DIR}/../../../source"/>
+                                    <listOptionValue value="${SRC_BLE_DIR}/../../../kernel/tirtos/packages"/>
+                                    <listOptionValue value="${XDC_CG_ROOT}/packages"/>
+                                    <listOptionValue value="${CG_TOOL_ROOT}/include"/>
+                                </option>
+                                <option id="com.ti.ccstudio.buildDefinitions.TMS470_18.12.compilerID.LITTLE_ENDIAN.1664014910" superClass="com.ti.ccstudio.buildDefinitions.TMS470_18.12.compilerID.LITTLE_ENDIAN" value="true" valueType="boolean"/>
+                                <option id="com.ti.ccstudio.buildDefinitions.TMS470_18.12.compilerID.DEFINE.1681927035" superClass="com.ti.ccstudio.buildDefinitions.TMS470_18.12.compilerID.DEFINE" valueType="definedSymbols">
+                                    <listOptionValue value="${COM_TI_XDC_SYMBOLS}"/>
+                                    <listOptionValue value="${COM_TI_SIMPLELINK_CC2640R2_SDK_SYMBOLS}"/>
+                                    <listOptionValue value="${XDC_SYMBOLS}"/>
+                                    <listOptionValue value="DeviceFamily_CC26X0R2"/>
+                                </option>
+                                <option id="com.ti.ccstudio.buildDefinitions.TMS470_18.12.compilerID.CMD_FILE.713976239" superClass="com.ti.ccstudio.buildDefinitions.TMS470_18.12.compilerID.CMD_FILE" valueType="stringList">
+                                    <listOptionValue value="${PROJECT_LOC}/TOOLS/defines/ble5_simple_peripheral_cc2640r2lp_stack_library_FlashROM_Library_PTM.opt"/>
+                                    <listOptionValue value="${SRC_BLE_DIR}/config/build_components.opt"/>
+                                    <listOptionValue value="${SRC_BLE_DIR}/config/factory_config.opt"/>
+                                    <listOptionValue value="${PROJECT_LOC}/TOOLS/build_config_ptm.opt"/>
+                                </option>
+                                <option id="com.ti.ccstudio.buildDefinitions.TMS470_18.12.compilerID.OPT_LEVEL.1151731596" superClass="com.ti.ccstudio.buildDefinitions.TMS470_18.12.compilerID.OPT_LEVEL" value="com.ti.ccstudio.buildDefinitions.TMS470_18.12.compilerID.OPT_LEVEL.4" valueType="enumerated"/>
+                                <option id="com.ti.ccstudio.buildDefinitions.TMS470_18.12.compilerID.OPT_FOR_SPEED.340835911" superClass="com.ti.ccstudio.buildDefinitions.TMS470_18.12.compilerID.OPT_FOR_SPEED" value="com.ti.ccstudio.buildDefinitions.TMS470_18.12.compilerID.OPT_FOR_SPEED.0" valueType="enumerated"/>
+                                <option id="com.ti.ccstudio.buildDefinitions.TMS470_18.12.compilerID.DEBUGGING_MODEL.201204156" superClass="com.ti.ccstudio.buildDefinitions.TMS470_18.12.compilerID.DEBUGGING_MODEL" value="com.ti.ccstudio.buildDefinitions.TMS470_18.12.compilerID.DEBUGGING_MODEL.SYMDEBUG__DWARF" valueType="enumerated"/>
+                                <option id="com.ti.ccstudio.buildDefinitions.TMS470_18.12.compilerID.C_DIALECT.350423921" superClass="com.ti.ccstudio.buildDefinitions.TMS470_18.12.compilerID.C_DIALECT" value="com.ti.ccstudio.buildDefinitions.TMS470_18.12.compilerID.C_DIALECT.C99" valueType="enumerated"/>
+                                <option id="com.ti.ccstudio.buildDefinitions.TMS470_18.12.compilerID.GCC.411708175" superClass="com.ti.ccstudio.buildDefinitions.TMS470_18.12.compilerID.GCC" value="true" valueType="boolean"/>
+                                <option id="com.ti.ccstudio.buildDefinitions.TMS470_18.12.compilerID.GEN_FUNC_SUBSECTIONS.1923341216" superClass="com.ti.ccstudio.buildDefinitions.TMS470_18.12.compilerID.GEN_FUNC_SUBSECTIONS" value="com.ti.ccstudio.buildDefinitions.TMS470_18.12.compilerID.GEN_FUNC_SUBSECTIONS.on" valueType="enumerated"/>
+                            </tool>
+                            <tool id="com.ti.ccstudio.buildDefinitions.TMS470_18.12.library.librarianDebug.1277291322" name="Arm Archiver" superClass="com.ti.ccstudio.buildDefinitions.TMS470_18.12.library.librarianDebug">
+                                <option id="com.ti.ccstudio.buildDefinitions.TMS470_18.12.archiverID.OUTPUT_FILE.741383836" superClass="com.ti.ccstudio.buildDefinitions.TMS470_18.12.archiverID.OUTPUT_FILE" value="${ProjName}.lib" valueType="string"/>
+                            </tool>
+                        </toolChain>
+                    </folderInfo>
+                    <sourceEntries>
+                        <entry excluding="TOOLS/build_config.opt|TOOLS/defines/ble5_simple_peripheral_cc2640r2lp_stack_library_FlashROM_Library.opt" flags="VALUE_WORKSPACE_PATH|RESOLVED" kind="sourcePath" name=""/>
+                    </sourceEntries>
+                </configuration>
+            </storageModule>
+            <storageModule moduleId="org.eclipse.cdt.core.externalSettings"/>
+        </cconfiguration>
+    </storageModule>
+    <storageModule moduleId="cdtBuildSystem" version="4.0.0">
+        <project id="ble5_simple_peripheral_cc2640r2lp_stack_library.com.ti.ccstudio.buildDefinitions.TMS470.ProjectType.886187057" name="TMS470" projectType="com.ti.ccstudio.buildDefinitions.TMS470.ProjectType"/>
+    </storageModule>
+</cproject>

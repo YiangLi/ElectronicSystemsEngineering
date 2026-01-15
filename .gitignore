@@ -1,0 +1,29 @@
+# CCS/Eclipse
+.settings/
+.metadata/
+*.launch
+*.log
+
+# Build outputs
+Debug/
+Release/
+FlashROM*/
+FlashOnly*/
+GeneratedBinaries/
+*.obj
+*.out
+*.map
+*.hex
+*.bin
+*.elf
+*.d
+*.pp
+*.asm
+*.lst
+
+# Target config (usually local)
+targetConfigs/
+
+# OS junk
+.DS_Store
+Thumbs.db
